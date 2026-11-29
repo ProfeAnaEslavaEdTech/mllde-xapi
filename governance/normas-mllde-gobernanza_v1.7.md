@@ -217,7 +217,7 @@
 **Detección de salidas de rol** (en el control diario y en la auditoría con el export del LRS):
 - **A1:** un `instructor` que no está en el registro indica un agente no autorizado.
 - **A2:** un agente en un verbo o flujo que no es el suyo indica una salida de rol. Por ejemplo, cualquier agente distinto del Evaluador en un `completed`.
-- **A3:** un agente como actor de una sentencia de aprendizaje. *Su alcance (solo agentes, o cualquier actor que no sea el alumno) está en revisión desde el 18 nov.*
+- **A3:** un agente de IA (inteligencia artificial) como actor de una sentencia de aprendizaje. El control se aplica solo a los agentes de IA.
   - **Informe (18 nov):** cuando A3 salta, el control genera un informe con los datos del registro (ID de cada sentencia, actor, verbo, fecha y hora) que se adjunta a la auditoría. Lo envía por correo al desarrollador y a la persona que ejerce de administradora y auditora como *learning engineer*; hoy, Ana Eslava-Graterol, mientras tenga ese rol.
 - **A4:** una llamada registrada (N8 de la spec) sin sentencia o sin `instructor`.
 
@@ -279,7 +279,7 @@ Análisis del registro publicado v0.8.3 (153 conceptos) frente a estas normas. *
 
 **Campos nuevos dentro de `ext/level-decision` (bump del objeto, no IRI nuevo):** `decisionActor` (self · reviewer; `teacher` sale el 11 nov: la decisión del profesor no entra en la LRS, P4) · `evidenceReviewed` (boolean, P4) · `status` (proposed · accepted · rejected · pending) · `reviewTrigger` (none · jump2plus · c-entry · dispute).
 
-**Lo que NO se acuña:** bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. Los IRIs funcionan como identificadores aunque `w3id.org/mllde` siga en PR; conviene resolver el namespace. **Acuñados en el registro y en el perfil v0.8.3**, junto con la plantilla `attempted-mission` (la tarea que genera cada agente, con el generador en `context.instructor`). Análisis del 9 nov.
+**Lo que NO se acuña:** bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. El espacio de nombres de los IRIs es `w3id.org/mllde`, con el registro aceptado. **Acuñados en el registro y en el perfil v0.8.3**, junto con la plantilla `attempted-mission` (la tarea que genera cada agente, con el generador en `context.instructor`). Análisis del 9 nov.
 
 ## El guardián (regla específica)
 

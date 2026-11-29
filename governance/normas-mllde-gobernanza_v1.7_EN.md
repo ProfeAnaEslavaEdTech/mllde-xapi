@@ -216,7 +216,7 @@
 **Detection of out-of-role behaviour** (in the daily check and in the audit with the LRS export):
 - **A1:** an `instructor` that is not in the registry indicates an unauthorised agent.
 - **A2:** an agent in a verb or flow that is not its own indicates out-of-role behaviour. For example, any agent other than the Evaluator in a `completed`.
-- **A3:** an agent as actor of a learning statement. *Its scope (agents only, or any actor that is not the learner) is under review since 18 Nov.*
+- **A3:** an AI (artificial intelligence) agent as actor of a learning statement. The check applies only to AI agents.
   - **Report (18 Nov):** when A3 fires, the check produces a report with the log data (ID of each statement, actor, verb, date and time), which is attached to the audit. It emails it to the developer and to the person acting as administrator and auditor in the *learning engineer* role; today, Ana Eslava-Graterol, while she holds that role.
 - **A4:** a logged call (N8 of the spec) without a statement or without `instructor`.
 
@@ -278,7 +278,7 @@ Analysis of the published registry v0.8.3 (153 concepts) against these norms. **
 
 **New fields inside `ext/level-decision` (bump of the object, not a new IRI):** `decisionActor` (self · reviewer; `teacher` removed on 11 Nov: the teacher's decision does not enter the LRS, P4) · `evidenceReviewed` (boolean, P4) · `status` (proposed · accepted · rejected · pending) · `reviewTrigger` (none · jump2plus · c-entry · dispute).
 
-**What is NOT minted:** downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The IRIs work as identifiers even while `w3id.org/mllde` is still in a PR; the namespace should be resolved. **Minted in registry and profile v0.8.3**, together with the template `attempted-mission` (the task that each agent generates, with the generator in `context.instructor`). Analysis of 9 Nov.
+**What is NOT minted:** downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The namespace of the IRIs is `w3id.org/mllde`, with the registration accepted. **Minted in registry and profile v0.8.3**, together with the template `attempted-mission` (the task that each agent generates, with the generator in `context.instructor`). Analysis of 9 Nov.
 
 ## The guardian (specific rule)
 

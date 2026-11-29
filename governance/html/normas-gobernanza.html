@@ -391,7 +391,7 @@ details.acc .acc-body{padding:0 18px 14px}
 <ul>
 <li><strong>A1:</strong> un <code>instructor</code> que no está en el registro indica un agente no autorizado.</li>
 <li><strong>A2:</strong> un agente en un verbo o flujo que no es el suyo indica una salida de rol. Por ejemplo, cualquier agente distinto del Evaluador en un <code>completed</code>.</li>
-<li><strong>A3:</strong> un agente como actor de una sentencia de aprendizaje. <em>Su alcance (solo agentes, o cualquier actor que no sea el alumno) está en revisión desde el 18 nov.</em>
+<li><strong>A3:</strong> un agente de IA (inteligencia artificial) como actor de una sentencia de aprendizaje. El control se aplica solo a los agentes de IA.
 <ul>
 <li><strong>Informe (18 nov):</strong> cuando A3 salta, el control genera un informe con los datos del registro (ID de cada sentencia, actor, verbo, fecha y hora) que se adjunta a la auditoría. Lo envía por correo al desarrollador y a la persona que ejerce de administradora y auditora como <em>learning engineer</em>; hoy, Ana Eslava-Graterol, mientras tenga ese rol.</li>
 </ul></li>
@@ -474,7 +474,7 @@ details.acc .acc-body{padding:0 18px 14px}
 </tbody>
 </table></div>
 <p><strong>Campos nuevos dentro de <code>ext/level-decision</code> (bump del objeto, no IRI nuevo):</strong> <code>decisionActor</code> (self · reviewer; <code>teacher</code> sale el 11 nov: la decisión del profesor no entra en la LRS, P4) · <code>evidenceReviewed</code> (boolean, P4) · <code>status</code> (proposed · accepted · rejected · pending) · <code>reviewTrigger</code> (none · jump2plus · c-entry · dispute).</p>
-<p><strong>Lo que NO se acuña:</strong> bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. Los IRIs funcionan como identificadores aunque <code>w3id.org/mllde</code> siga en PR; conviene resolver el namespace. <strong>Acuñados en el registro y en el perfil v0.8.3</strong>, junto con la plantilla <code>attempted-mission</code> (la tarea que genera cada agente, con el generador en <code>context.instructor</code>). Análisis del 9 nov.</p>
+<p><strong>Lo que NO se acuña:</strong> bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. El espacio de nombres de los IRIs es <code>w3id.org/mllde</code>, con el registro aceptado. <strong>Acuñados en el registro y en el perfil v0.8.3</strong>, junto con la plantilla <code>attempted-mission</code> (la tarea que genera cada agente, con el generador en <code>context.instructor</code>). Análisis del 9 nov.</p>
 </div></details><details class="acc"><summary><h2 id="es-el-guardian-regla-especifica">El guardián (regla específica)</h2></summary><div class="acc-body">
 <p>Ningún agente puede <strong>analizar y corregir el sistema por su cuenta</strong>. Un vigilante solo alerta (fail-closed, sin acceso de escritura). Su función la cubre la prueba N3 + CI: auditable, repetible y sin privilegios.</p>
 <p><strong>Vigilancia independiente (18 nov):</strong> un aviso de «sin señal» corre <strong>fuera del alojamiento de la app</strong>. Comprueba cada pocos minutos que la app responde y que las sentencias llegan al LRS, y si no, avisa por correo a la autora y al desarrollador. Solo alerta: no lee ni escribe datos de alumnos. <strong>Motivo:</strong> el control diario corre en el mismo alojamiento que la app; si el alojamiento falla, no puede avisar.</p>
@@ -731,7 +731,7 @@ details.acc .acc-body{padding:0 18px 14px}
 <ul>
 <li><strong>A1:</strong> an <code>instructor</code> that is not in the registry indicates an unauthorised agent.</li>
 <li><strong>A2:</strong> an agent in a verb or flow that is not its own indicates out-of-role behaviour. For example, any agent other than the Evaluator in a <code>completed</code>.</li>
-<li><strong>A3:</strong> an agent as actor of a learning statement. <em>Its scope (agents only, or any actor that is not the learner) is under review since 18 Nov.</em>
+<li><strong>A3:</strong> an AI (artificial intelligence) agent as actor of a learning statement. The check applies only to AI agents.
 <ul>
 <li><strong>Report (18 Nov):</strong> when A3 fires, the check produces a report with the log data (ID of each statement, actor, verb, date and time), which is attached to the audit. It emails it to the developer and to the person acting as administrator and auditor in the <em>learning engineer</em> role; today, Ana Eslava-Graterol, while she holds that role.</li>
 </ul></li>
@@ -814,7 +814,7 @@ details.acc .acc-body{padding:0 18px 14px}
 </tbody>
 </table></div>
 <p><strong>New fields inside <code>ext/level-decision</code> (bump of the object, not a new IRI):</strong> <code>decisionActor</code> (self · reviewer; <code>teacher</code> removed on 11 Nov: the teacher's decision does not enter the LRS, P4) · <code>evidenceReviewed</code> (boolean, P4) · <code>status</code> (proposed · accepted · rejected · pending) · <code>reviewTrigger</code> (none · jump2plus · c-entry · dispute).</p>
-<p><strong>What is NOT minted:</strong> downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The IRIs work as identifiers even while <code>w3id.org/mllde</code> is still in a PR; the namespace should be resolved. <strong>Minted in registry and profile v0.8.3</strong>, together with the template <code>attempted-mission</code> (the task that each agent generates, with the generator in <code>context.instructor</code>). Analysis of 9 Nov.</p>
+<p><strong>What is NOT minted:</strong> downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The namespace of the IRIs is <code>w3id.org/mllde</code>, with the registration accepted. <strong>Minted in registry and profile v0.8.3</strong>, together with the template <code>attempted-mission</code> (the task that each agent generates, with the generator in <code>context.instructor</code>). Analysis of 9 Nov.</p>
 </div></details><details class="acc"><summary><h2 id="en-the-guardian-specific-rule">The guardian (specific rule)</h2></summary><div class="acc-body">
 <p>No agent may <strong>analyse and correct the system on its own</strong>. A watcher only alerts (fail-closed, without write access). Its function is covered by the N3 test + CI: auditable, repeatable and without privileges.</p>
 <p><strong>Independent monitoring (18 Nov):</strong> a "no signal" alert runs <strong>outside the app's hosting</strong>. Every few minutes it checks that the app responds and that statements reach the LRS; if not, it emails the author and the developer. It only alerts: it neither reads nor writes learner data. <strong>Reason:</strong> the daily check runs on the same hosting as the app; if the hosting fails, it cannot alert.</p>
