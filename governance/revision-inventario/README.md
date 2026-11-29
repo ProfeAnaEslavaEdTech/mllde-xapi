@@ -38,6 +38,13 @@
 
 ## 2. Otros hallazgos
 
+**Resueltos desde el 29 nov.** Los identificadores no cambian.
+- **1.** La ficha aprobada cuenta las dos formas, la simple y la continua, como el English Grammar Profile, que las da en B2. El ejemplo de la base, con la forma simple, sirve. El identificador dice «continuo», pero no se renombra.
+- **2 a 8.** El ejemplo de la base es nuevo: una frase completa, con el término completo y sin repetir un descriptor de vocabulario. En A2, el ejemplo es de movimiento físico.
+- **9.** Se queda en gramática. Su ficha dice que aquí cuenta la forma que suaviza, y que el acto de discrepar con tacto cuenta además en habla (`en.spk.c1.diplomatic-disagree`).
+- **10.** El vocabulario A1 dice «business context», como los demás niveles.
+- **11.** Solo se anota.
+
 | # | Descriptor | Hallazgo | Por qué importa |
 |---|---|---|---|
 | 1 | `en.gram.b2.future-perfect-cont` | El id dice «continuo», la forma mezcla los dos («will have (been) + pp/-ing») y el ejemplo usa el simple («we'll have shipped») | La IA no sabe si cuenta el simple. Hay que separarlos o renombrar la descripción (el id no se renombra) |
