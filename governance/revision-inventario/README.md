@@ -6,7 +6,7 @@
 - 100 de habla;
 - 71 de mediación.
 
-**Qué no se hizo:** cotejar cada descriptor con la hoja oficial *CEFR Descriptors (2020)* (H9). Sigue pendiente.
+**El cotejo con las fuentes oficiales** (H9) se hizo el 27 nov: el Volumen complementario del MCER (2020), el English Grammar Profile y el English Vocabulary Profile.
 
 ## 1. Can-do mal formados: 66, todos de gramática
 
@@ -31,7 +31,7 @@
 - `en.gram.c1.passive-reporting` («Can distance/attribute a claim…») **está bien**: *distance* y *attribute* son verbos;
 - `en.gram.b2.result-so-such` («Can cause and consequence…») **está mal** y se me había escapado.
 
-**La propuesta de corrección** está en `can-do_mal_formados_y_propuesta.csv` (en esta carpeta):
+**La corrección está aplicada** en la base y en el inventario publicado desde el 29 nov. Es la de `can-do_mal_formados_y_propuesta.csv` (en esta carpeta), que conserva el texto anterior y los identificadores de antes del cambio de nivel del 27 nov:
 - solo cambia la función, lo que va antes de «using:»;
 - la forma no se toca;
 - ejemplo: «Can distinguish unfinished or relevant-now time from finished time using: present perfect vs past simple».
