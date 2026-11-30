@@ -278,7 +278,7 @@ Analysis of the published registry v0.8.3 (153 concepts) against these norms. **
 
 **New fields inside `ext/level-decision` (bump of the object, not a new IRI):** `decisionActor` (self · reviewer; `teacher` removed on 11 Nov: the teacher's decision does not enter the LRS, P4) · `evidenceReviewed` (boolean, P4) · `status` (proposed · accepted · rejected · pending) · `reviewTrigger` (none · jump2plus · c-entry · dispute).
 
-**What is NOT minted:** downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The namespace of the IRIs is `w3id.org/mllde`, with the registration accepted. **Minted in registry and profile v0.8.3**, together with the template `attempted-mission` (the task that each agent generates, with the generator in `context.instructor`). Analysis of 9 Nov.
+**What is NOT minted:** downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The namespace of the IRIs is `w3id.org/mllde`; its registration was requested from w3id on 30 Nov 2026 ([perma-id/w3id.org#7352](https://github.com/perma-id/w3id.org/pull/7352)). **Minted in registry and profile v0.8.3**, together with the template `attempted-mission` (the task that each agent generates, with the generator in `context.instructor`). Analysis of 9 Nov.
 
 ## The guardian (specific rule)
 
