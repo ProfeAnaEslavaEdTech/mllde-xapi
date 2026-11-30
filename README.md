@@ -72,7 +72,7 @@ interaction and mediation.
 ## Roadmap
 
 1. **Profile (published, v0.8.3):** `mllde-xapi-profile_v0.8.3.jsonld` — a self-contained JSON-LD document; it does not depend on any external server.
-2. **Persistent IRIs (PR prepared):** the payload in `w3id/ids/mllde/` is ready; open a pull request to `perma-id/w3id.org` adding the directory **`ids/mllde/`** (identifiers live under `ids/`, not the repo root) with this `.htaccess`. On merge, `w3id.org/mllde/*` resolves: `/profile` → the JSON-LD Profile, all other paths → the registry (302). This is the durable, vendor-independent home for the vocabulary.
+2. **Persistent IRIs (PR prepared):** the payload in `w3id/ids/mllde/` is ready; open a pull request to `perma-id/w3id.org`, filed from the KnowledgeCrafterEduTech account, a member of the ProfeAnaEslavaEdTech organization, adding the directory **`ids/mllde/`** (identifiers live under `ids/`, not the repo root) with this `.htaccess`. On merge, `w3id.org/mllde/*` resolves: `/profile` → the JSON-LD Profile, all other paths → the registry (302). This is the durable, vendor-independent home for the vocabulary.
 3. **Discovery (reference only):** `adlnet/xapi-authored-profiles` was **archived (read-only) on 2026-03-12** and no longer accepts PRs; it serves as a template, not a publication target. MLLDE is therefore self-hosted here and resolved via w3id, independent of ADL; submit to a public registry if and when a stable one is available.
 
 ## Setup notes
