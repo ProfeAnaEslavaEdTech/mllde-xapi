@@ -203,7 +203,7 @@
 - **Teo, el agente de soporte, se declara en el registro** (`support-agent`, decisión de la autora, 10 nov). Está fuera del aprendizaje, pero habla con el usuario (art. 50). **Nunca aparece en una sentencia de aprendizaje** (si aparece, salta A2); su rastro es el registro de llamadas.
 - **Nunca reciben identificador de agente ni aparecen en `instructor`:**
   - la infraestructura (ASR, OCR, planificador SRS);
-  - el motor (determinista) y los programas que no son IA (consolidador, guardián, límite de ritmo).
+  - el motor (determinista) y los programas que no son IA (consolidador, vigilante del guardián, límite de ritmo).
 
 **Forma exacta de los identificadores** (equivalente a la regla de IRIs del 24 sep: «0 verbos ADL en https://», «0 verbos MLLDE en http://», que se mantiene):
 1. Un solo identificador, `account`; nunca `mbox` ni `openid`.
@@ -283,7 +283,9 @@ Análisis del registro publicado v0.8.3 (153 conceptos) frente a estas normas. *
 
 ## El guardián (regla específica)
 
-Ningún agente puede **analizar y corregir el sistema por su cuenta**. Un vigilante solo alerta (fail-closed, sin acceso de escritura). Su función la cubre la prueba N3 + CI: auditable, repetible y sin privilegios.
+**El guardián es el arnés:** el conjunto de reglas y normas que mantiene a cada agente de IA en su papel, para que ninguna IA haga la tarea por el alumno. Es IA con un propósito educativo. Lo forman las normas de este documento, los controles que las comprueban (la prueba N3 + CI y los controles A1–A4 de R-ID) y el motor (determinista), que revisa cada respuesta antes de que llegue al alumno.
+
+Una de sus piezas es el vigilante. Ningún agente puede **analizar y corregir el sistema por su cuenta**. Un vigilante solo alerta (fail-closed, sin acceso de escritura). Su función la cubre la prueba N3 + CI: auditable, repetible y sin privilegios.
 
 **Vigilancia independiente (18 nov):** un aviso de «sin señal» corre **fuera del alojamiento de la app**. Comprueba cada pocos minutos que la app responde y que las sentencias llegan al LRS, y si no, avisa por correo a la autora y al desarrollador. Solo alerta: no lee ni escribe datos de alumnos. **Motivo:** el control diario corre en el mismo alojamiento que la app; si el alojamiento falla, no puede avisar.
 

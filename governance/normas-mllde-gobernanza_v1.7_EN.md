@@ -202,7 +202,7 @@
 - **Teo, the support agent, is declared in the registry** (`support-agent`, author's decision, 10 Nov). It is outside learning, but it talks to the user (art. 50). **It never appears in a learning statement** (if it does, A2 fires); its trace is the call log.
 - **They never receive an agent identifier or appear in `instructor`:**
   - infrastructure (ASR, OCR, SRS scheduler);
-  - code (consolidator, guardian, rate limit).
+  - code (consolidator, the guardian's watcher, rate limit).
 
 **Exact form of identifiers** (equivalent to the IRI rule of 24 Sep: "0 ADL verbs in https://", "0 MLLDE verbs in http://", which still holds):
 1. A single identifier, `account`; never `mbox` or `openid`.
@@ -282,7 +282,9 @@ Analysis of the published registry v0.8.3 (153 concepts) against these norms. **
 
 ## The guardian (specific rule)
 
-No agent may **analyse and correct the system on its own**. A watcher only alerts (fail-closed, without write access). Its function is covered by the N3 test + CI: auditable, repeatable and without privileges.
+**The guardian is the harness:** the set of rules and norms that keeps each AI agent in its role, so that no AI does the task for the learner. This is AI with an educational purpose. It is made of the norms in this document, the checks that test them (the N3 test + CI and the R-ID checks A1–A4) and the engine (deterministic), which checks every answer before it reaches the learner.
+
+One of its parts is the watcher. No agent may **analyse and correct the system on its own**. A watcher only alerts (fail-closed, without write access). Its function is covered by the N3 test + CI: auditable, repeatable and without privileges.
 
 **Independent monitoring (18 Nov):** a "no signal" alert runs **outside the app's hosting**. Every few minutes it checks that the app responds and that statements reach the LRS; if not, it emails the author and the developer. It only alerts: it neither reads nor writes learner data. **Reason:** the daily check runs on the same hosting as the app; if the hosting fails, it cannot alert.
 

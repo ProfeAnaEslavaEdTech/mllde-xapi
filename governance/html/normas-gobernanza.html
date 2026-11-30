@@ -374,7 +374,7 @@ details.acc .acc-body{padding:0 18px 14px}
 <li><strong>Nunca reciben identificador de agente ni aparecen en <code>instructor</code>:</strong>
 <ul>
 <li>la infraestructura (ASR, OCR, planificador SRS);</li>
-<li>el motor (determinista) y los programas que no son IA (consolidador, guardián, límite de ritmo).</li>
+<li>el motor (determinista) y los programas que no son IA (consolidador, vigilante del guardián, límite de ritmo).</li>
 </ul></li>
 </ul>
 <p><strong>Forma exacta de los identificadores</strong> (equivalente a la regla de IRIs del 24 sep: «0 verbos ADL en https://», «0 verbos MLLDE en http://», que se mantiene):</p>
@@ -476,7 +476,8 @@ details.acc .acc-body{padding:0 18px 14px}
 <p><strong>Campos nuevos dentro de <code>ext/level-decision</code> (bump del objeto, no IRI nuevo):</strong> <code>decisionActor</code> (self · reviewer; <code>teacher</code> sale el 11 nov: la decisión del profesor no entra en la LRS, P4) · <code>evidenceReviewed</code> (boolean, P4) · <code>status</code> (proposed · accepted · rejected · pending) · <code>reviewTrigger</code> (none · jump2plus · c-entry · dispute).</p>
 <p><strong>Lo que NO se acuña:</strong> bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. El espacio de nombres de los IRIs es <code>w3id.org/mllde</code>; su registro se solicitó a w3id el 30 nov 2026 (<a href="https://github.com/perma-id/w3id.org/pull/7352">perma-id/w3id.org#7352</a>). <strong>Acuñados en el registro y en el perfil v0.8.3</strong>, junto con la plantilla <code>attempted-mission</code> (la tarea que genera cada agente, con el generador en <code>context.instructor</code>). Análisis del 9 nov.</p>
 </div></details><details class="acc"><summary><h2 id="es-el-guardian-regla-especifica">El guardián (regla específica)</h2></summary><div class="acc-body">
-<p>Ningún agente puede <strong>analizar y corregir el sistema por su cuenta</strong>. Un vigilante solo alerta (fail-closed, sin acceso de escritura). Su función la cubre la prueba N3 + CI: auditable, repetible y sin privilegios.</p>
+<p><strong>El guardián es el arnés:</strong> el conjunto de reglas y normas que mantiene a cada agente de IA en su papel, para que ninguna IA haga la tarea por el alumno. Es IA con un propósito educativo. Lo forman las normas de este documento, los controles que las comprueban (la prueba N3 + CI y los controles A1–A4 de R-ID) y el motor (determinista), que revisa cada respuesta antes de que llegue al alumno.</p>
+<p>Una de sus piezas es el vigilante. Ningún agente puede <strong>analizar y corregir el sistema por su cuenta</strong>. Un vigilante solo alerta (fail-closed, sin acceso de escritura). Su función la cubre la prueba N3 + CI: auditable, repetible y sin privilegios.</p>
 <p><strong>Vigilancia independiente (18 nov):</strong> un aviso de «sin señal» corre <strong>fuera del alojamiento de la app</strong>. Comprueba cada pocos minutos que la app responde y que las sentencias llegan al LRS, y si no, avisa por correo a la autora y al desarrollador. Solo alerta: no lee ni escribe datos de alumnos. <strong>Motivo:</strong> el control diario corre en el mismo alojamiento que la app; si el alojamiento falla, no puede avisar.</p>
 <hr />
 <p><em>Modelo de enseñanza MLLDE © 2026 Ana Eslava-Graterol (UPV). Preparado con asistencia de IA y revisado por la autora, en el espíritu del art. 50 del Reglamento (UE) 2024/1689.</em></p>
@@ -714,7 +715,7 @@ details.acc .acc-body{padding:0 18px 14px}
 <li><strong>They never receive an agent identifier or appear in <code>instructor</code>:</strong>
 <ul>
 <li>infrastructure (ASR, OCR, SRS scheduler);</li>
-<li>code (consolidator, guardian, rate limit).</li>
+<li>code (consolidator, the guardian's watcher, rate limit).</li>
 </ul></li>
 </ul>
 <p><strong>Exact form of identifiers</strong> (equivalent to the IRI rule of 24 Sep: "0 ADL verbs in https://", "0 MLLDE verbs in http://", which still holds):</p>
@@ -816,7 +817,8 @@ details.acc .acc-body{padding:0 18px 14px}
 <p><strong>New fields inside <code>ext/level-decision</code> (bump of the object, not a new IRI):</strong> <code>decisionActor</code> (self · reviewer; <code>teacher</code> removed on 11 Nov: the teacher's decision does not enter the LRS, P4) · <code>evidenceReviewed</code> (boolean, P4) · <code>status</code> (proposed · accepted · rejected · pending) · <code>reviewTrigger</code> (none · jump2plus · c-entry · dispute).</p>
 <p><strong>What is NOT minted:</strong> downgrades without acceptance, dark patterns and minors are rules of code, UX and onboarding; they are audited in T-NIVEL-1 and in design review, not in the LRS. The namespace of the IRIs is <code>w3id.org/mllde</code>; its registration was requested from w3id on 30 Nov 2026 (<a href="https://github.com/perma-id/w3id.org/pull/7352">perma-id/w3id.org#7352</a>). <strong>Minted in registry and profile v0.8.3</strong>, together with the template <code>attempted-mission</code> (the task that each agent generates, with the generator in <code>context.instructor</code>). Analysis of 9 Nov.</p>
 </div></details><details class="acc"><summary><h2 id="en-the-guardian-specific-rule">The guardian (specific rule)</h2></summary><div class="acc-body">
-<p>No agent may <strong>analyse and correct the system on its own</strong>. A watcher only alerts (fail-closed, without write access). Its function is covered by the N3 test + CI: auditable, repeatable and without privileges.</p>
+<p><strong>The guardian is the harness:</strong> the set of rules and norms that keeps each AI agent in its role, so that no AI does the task for the learner. This is AI with an educational purpose. It is made of the norms in this document, the checks that test them (the N3 test + CI and the R-ID checks A1–A4) and the engine (deterministic), which checks every answer before it reaches the learner.</p>
+<p>One of its parts is the watcher. No agent may <strong>analyse and correct the system on its own</strong>. A watcher only alerts (fail-closed, without write access). Its function is covered by the N3 test + CI: auditable, repeatable and without privileges.</p>
 <p><strong>Independent monitoring (18 Nov):</strong> a "no signal" alert runs <strong>outside the app's hosting</strong>. Every few minutes it checks that the app responds and that statements reach the LRS; if not, it emails the author and the developer. It only alerts: it neither reads nor writes learner data. <strong>Reason:</strong> the daily check runs on the same hosting as the app; if the hosting fails, it cannot alert.</p>
 <hr />
 <p><em>MLLDE teaching model © 2026 Ana Eslava-Graterol (UPV). Prepared with AI assistance and reviewed by the author, in the spirit of art. 50 of Regulation (EU) 2024/1689.</em></p>
