@@ -6,7 +6,8 @@
 #
 # ## Contact
 # Ana Eslava-Graterol (Universitat Politecnica de Valencia)
-# GitHub username: ProfeAnaEslavaEdTech
+# GitHub username: KnowledgeCrafterEduTech
+# Organization: https://github.com/ProfeAnaEslavaEdTech
 
 RewriteEngine on
 RewriteRule ^profile/?$ https://profeanaeslavaedtech.github.io/mllde-xapi/mllde-xapi-profile_v0.8.3.jsonld [R=302,L]

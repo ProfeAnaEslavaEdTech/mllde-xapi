@@ -11,4 +11,4 @@ Documentation: <https://profeanaeslavaedtech.github.io/mllde-xapi/>
 ## Contact
 
 - Ana Eslava-Graterol (Universitat Politècnica de València)
-- GitHub: [@ProfeAnaEslavaEdTech](https://github.com/ProfeAnaEslavaEdTech)
+- GitHub: [@KnowledgeCrafterEduTech](https://github.com/KnowledgeCrafterEduTech) (organization: [ProfeAnaEslavaEdTech](https://github.com/ProfeAnaEslavaEdTech))
