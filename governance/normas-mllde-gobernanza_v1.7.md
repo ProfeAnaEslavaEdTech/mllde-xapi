@@ -279,7 +279,7 @@ Análisis del registro publicado v0.8.3 (153 conceptos) frente a estas normas. *
 
 **Campos nuevos dentro de `ext/level-decision` (bump del objeto, no IRI nuevo):** `decisionActor` (self · reviewer; `teacher` sale el 11 nov: la decisión del profesor no entra en la LRS, P4) · `evidenceReviewed` (boolean, P4) · `status` (proposed · accepted · rejected · pending) · `reviewTrigger` (none · jump2plus · c-entry · dispute).
 
-**Lo que NO se acuña:** bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. El espacio de nombres de los IRIs es `w3id.org/mllde`; su registro se solicitó a w3id el 30 nov 2026 ([perma-id/w3id.org#7352](https://github.com/perma-id/w3id.org/pull/7352)). **Acuñados en el registro y en el perfil v0.8.3**, junto con la plantilla `attempted-mission` (la tarea que genera cada agente, con el generador en `context.instructor`). Análisis del 9 nov.
+**Lo que NO se acuña:** bajadas sin aceptación, patrones oscuros y menores son reglas de código, UX y onboarding; se auditan en T-NIVEL-1 y en revisión de diseño, no en la LRS. El espacio de nombres de los IRIs es `w3id.org/mllde`; su registro en w3id se solicitó el 30 nov 2026 y se aceptó el 1 dic 2026 ([perma-id/w3id.org#7352](https://github.com/perma-id/w3id.org/pull/7352)). **Acuñados en el registro y en el perfil v0.8.3**, junto con la plantilla `attempted-mission` (la tarea que genera cada agente, con el generador en `context.instructor`). Análisis del 9 nov.
 
 ## El guardián (regla específica)
 

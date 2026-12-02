@@ -10,7 +10,7 @@
   },
   "_namespacePolicy": {
     "canonicalBase": "https://w3id.org/mllde",
-    "rationale": "w3id.org is the free, community-run persistent-identifier service used by modern xAPI profiles (audio, cmi5, seriousgames all live under w3id.org/xapi/). Registering w3id.org/mllde is a single GitHub pull request, filed from the KnowledgeCrafterEduTech GitHub account, a member of the ProfeAnaEslavaEdTech organization, and keeps IRIs stable even if a personal domain lapses.",
+    "rationale": "w3id.org is the free, community-run persistent-identifier service used by modern xAPI profiles (audio, cmi5, seriousgames all live under w3id.org/xapi/). w3id.org/mllde was registered with a single GitHub pull request (perma-id/w3id.org#7352), filed on 30 Nov 2026 from the KnowledgeCrafterEduTech GitHub account, a member of the ProfeAnaEslavaEdTech organization, and accepted on 1 Dec 2026. It keeps IRIs stable even if a personal domain lapses.",
     "fallbackBase": "https://profeanaeslava.com/xapi",
     "rules": [
       "Reuse-first: if an established IRI (ADL, w3id profile) matches the meaning exactly, reuse it; never mint a duplicate.",
